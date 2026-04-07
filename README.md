@@ -1,10 +1,15 @@
 # catanatron_c
 
-A fast Settlers of Catan game engine and AI in pure C.
+A fast Settlers of Catan game engine and AI in pure C. Based on [Catanatron](https://github.com/bcollazo/catanatron) by Bryan Collazo.
 
-Simulates full games of Catan at **20,000+ games/sec** (random players) or **780+ games/sec** (AlphaBeta AI) on a single core. Multi-threaded on an Apple M5 Max: **10,000+ games/sec**. 66KB binary, zero dependencies.
+| | Python ([catanatron](https://github.com/bcollazo/catanatron)) | C (this repo) | Speedup |
+|--|---|---|---|
+| Random vs Random | 119 games/sec | **20,480 games/sec** | **172x** |
+| AB:2 vs AB:2 | 1.15 games/sec | **781 games/sec** | **679x** |
+| AB:2 (multi-threaded) | -- | **9,900 games/sec** | -- |
+| Binary size | ~50 MB + deps | **66 KB** | 775x smaller |
 
-Based on the game logic from [Catanatron](https://github.com/bcollazo/catanatron) by Bryan Collazo.
+66KB binary, zero dependencies, 2,813 lines of C.
 
 ## Build
 
